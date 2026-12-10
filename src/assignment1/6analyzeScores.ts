@@ -38,11 +38,8 @@ function analyzeScores(scores: number[]): void {
         }
     }
 
-    const aboveOrEqualCount = aboveCount + equalCount;
 
     console.log("Average:", average);
-    console.log(`Above or equal average: ${aboveOrEqualCount}`);
-    console.log(`Below average: ${belowCount}`);
     console.log(`Above average: ${aboveCount}`);
     console.log(`Below average: ${belowCount}`);
     console.log(`Equal average: ${equalCount}`);
